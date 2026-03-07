@@ -33,3 +33,9 @@ saved_model/**/* filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
 *.zst filter=lfs diff=lfs merge=lfs -text
 *tfevents* filter=lfs diff=lfs merge=lfs -text
+demo/WebDAV页面.webp filter=lfs diff=lfs merge=lfs -text
+demo/后台管理页面.webp filter=lfs diff=lfs merge=lfs -text
+demo/图片浏览页面.webp filter=lfs diff=lfs merge=lfs -text
+demo/登录页面.webp filter=lfs diff=lfs merge=lfs -text
+demo/首页上传页面.webp filter=lfs diff=lfs merge=lfs -text
+logo.png filter=lfs diff=lfs merge=lfs -text

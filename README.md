@@ -1,11 +1,9 @@
 ---
-title: K VAULT
-emoji: 😻
-colorFrom: yellow
-colorTo: green
+title: K-Vault
 sdk: docker
-pinned: false
-short_description: 文件存储图床
+app_port: 7860
 ---
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+This Space runs the single-container HuggingFace deployment of K-Vault.
+
+Setup instructions and required variables are documented in `HUGGINGFACE-SPACES.md`.
