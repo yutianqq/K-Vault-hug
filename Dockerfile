@@ -33,7 +33,8 @@ COPY --from=frontend-build /app/frontend/dist/ /usr/share/nginx/html/
 
 RUN sed -i 's/\r$//' /usr/local/bin/start-hf-space.sh /app/frontend/nginx.huggingface.conf.template \
   && chmod +x /usr/local/bin/start-hf-space.sh \
-  && mkdir -p /data/chunks /run/nginx /var/lib/nginx/tmp /var/log/nginx
+  && mkdir -p /data/chunks /tmp/nginx \
+  && chown -R 1000:1000 /data /tmp/nginx
 
 ENV NODE_ENV=production
 ENV PORT=8787
@@ -43,5 +44,7 @@ ENV DB_PATH=/data/k-vault.db
 ENV CHUNK_DIR=/data/chunks
 
 EXPOSE 7860
+
+USER 1000
 
 CMD ["/usr/local/bin/start-hf-space.sh"]
