@@ -26,7 +26,7 @@ sed \
 node /app/server/index.js &
 api_pid=$!
 
-nginx -c "$NGINX_CONF" -g 'daemon off;' &
+nginx -c "$NGINX_CONF" -g 'daemon off; error_log /dev/stderr;' &
 nginx_pid=$!
 
 cleanup() {
