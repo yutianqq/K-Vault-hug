@@ -33,8 +33,8 @@ COPY --from=frontend-build /app/frontend/dist/ /usr/share/nginx/html/
 
 RUN sed -i 's/\r$//' /usr/local/bin/start-hf-space.sh /app/frontend/nginx.huggingface.conf.template \
   && chmod +x /usr/local/bin/start-hf-space.sh \
-  && mkdir -p /data/chunks /tmp/nginx \
-  && chown -R 1000:1000 /data /tmp/nginx
+  && mkdir -p /data/chunks /tmp/nginx /var/lib/nginx/logs /run/nginx \
+  && chown -R 1000:1000 /data /tmp/nginx /var/lib/nginx /run/nginx
 
 ENV NODE_ENV=production
 ENV PORT=8787
